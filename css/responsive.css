@@ -1,0 +1,825 @@
+
+/* ==================================
+   LARGE LAPTOP
+================================== */
+
+@media (max-width: 1199px) {
+
+    .hero-title {
+
+        font-size: clamp(60px, 8vw, 95px);
+
+        letter-spacing: -5px;
+
+    }
+
+    .hero-profession {
+
+        font-size: 12px;
+
+    }
+
+    .hero-visual {
+
+        padding-right: 25px;
+
+    }
+
+}
+
+
+/* ==================================
+   TABLET AND SMALL LAPTOP
+================================== */
+
+@media (max-width: 991px) {
+
+    .navbar {
+
+        background: rgba(17,17,17,0.97);
+
+        padding: 16px 0;
+
+    }
+
+    .navbar-collapse {
+
+        padding: 25px 0 15px;
+
+    }
+
+    .navbar-nav {
+
+        gap: 10px;
+
+        margin-bottom: 25px;
+
+    }
+
+    .navbar .nav-link {
+
+        display: inline-block;
+
+        font-size: 16px;
+
+    }
+
+    .hero-section {
+
+        padding: 140px 0 40px;
+
+    }
+
+    .hero-content {
+
+        max-width: 650px;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(75px, 12vw, 110px);
+
+    }
+
+    .hero-description {
+
+        max-width: 550px;
+
+    }
+
+    .hero-visual {
+
+        margin-top: 20px;
+
+    }
+
+    .portrait-wrapper {
+
+        max-width: 430px;
+
+    }
+
+    .hero-bottom {
+
+        margin-top: 90px;
+
+        flex-wrap: wrap;
+
+    }
+
+    .creative-text {
+
+        display: none;
+
+    }
+
+}
+
+
+/* ==================================
+   MOBILE DEVICES
+================================== */
+
+@media (max-width: 575px) {
+
+    .container {
+
+        padding-left: 22px;
+
+        padding-right: 22px;
+
+    }
+
+    .navbar-brand {
+
+        font-size: 28px;
+
+    }
+
+    .hero-section {
+
+        padding-top: 120px;
+
+    }
+
+    .availability {
+
+        font-size: 9px;
+
+        letter-spacing: 1px;
+
+        margin-bottom: 25px;
+
+    }
+
+    .hero-intro {
+
+        font-size: 24px;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(48px, 13vw, 78px);
+
+        letter-spacing: -2.5px;
+
+        margin-bottom: 20px;
+
+    }
+
+    .accent-text {
+
+        font-size: 0.82em;
+
+    }
+
+    .hero-profession {
+
+        font-size: 12px;
+
+        line-height: 2;
+
+    }
+
+    .hero-description {
+
+        font-size: 14px;
+
+        line-height: 1.8;
+
+    }
+
+    .hero-buttons {
+
+        gap: 10px;
+
+    }
+
+    .primary-btn,
+    .secondary-btn {
+
+        padding: 13px 16px;
+
+        font-size: 12px;
+
+        gap: 10px;
+
+    }
+
+    .hero-visual {
+
+        padding: 15px 17px 25px 0;
+
+        margin-top: 10px;
+
+    }
+
+    .portrait-wrapper {
+
+        max-width: 340px;
+
+    }
+
+    .portrait-frame {
+
+        top: 12px;
+
+        left: 12px;
+
+    }
+
+    .creative-star {
+
+        width: 60px;
+
+        height: 60px;
+
+        top: -20px;
+
+        right: -20px;
+
+    }
+
+    .portrait-label {
+
+        left: -10px;
+
+        bottom: 20px;
+
+        padding: 12px 15px;
+
+        font-size: 10px;
+
+    }
+
+    .image-number {
+
+        bottom: -35px;
+
+        right: -12px;
+
+        font-size: 9px;
+
+    }
+
+    .hero-bottom {
+
+        margin-top: 65px;
+
+        padding-top: 20px;
+
+        gap: 20px;
+
+    }
+
+    .location-text,
+    .scroll-indicator {
+
+        font-size: 9px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .section-placeholder {
+
+        min-height: 300px;
+
+        padding: 80px 0;
+
+    }
+
+}
+
+
+/* ==================================
+   EXTRA SMALL MOBILE
+================================== */
+
+@media (max-width: 360px) {
+
+    .hero-title {
+
+        font-size: 46px;
+
+        letter-spacing: -2px;
+
+    }
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+    }
+
+    .primary-btn,
+    .secondary-btn {
+
+        width: 100%;
+
+    }
+
+    .hero-bottom {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+/* ==================================
+   ABOUT SECTION RESPONSIVE
+================================== */
+
+@media (max-width: 991px) {
+
+    .about-section {
+
+        padding: 85px 0;
+
+    }
+
+    .about-heading {
+
+        margin: 35px 0 50px;
+
+    }
+
+    .about-content {
+
+        padding-left: 0;
+
+        margin-top: 20px;
+
+    }
+
+    .about-visual {
+
+        max-width: 380px;
+
+    }
+
+    .about-disciplines {
+
+        margin-top: 60px;
+
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .discipline-item {
+
+        border-bottom: 1px solid #cccccc;
+
+        padding: 25px 0;
+
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .about-section {
+
+        padding: 65px 0;
+
+    }
+
+    .section-header {
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+    }
+
+    .about-section-number {
+
+        font-size: 10px;
+
+    }
+
+    .section-side-text {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .about-heading h2 {
+
+        font-size: 48px;
+
+        letter-spacing: -2px;
+
+    }
+
+    .about-visual {
+
+        max-width: 290px;
+
+        width: calc(100% - 25px);
+
+    }
+
+    .about-image-frame {
+
+        transform: translate(12px, 12px);
+
+    }
+
+    .about-image-label {
+
+        right: -15px;
+
+        padding: 12px 15px;
+
+        font-size: 10px;
+
+    }
+
+    .about-image-label i {
+
+        font-size: 18px;
+
+    }
+
+    .about-content h3 {
+
+        font-size: 29px;
+
+    }
+
+    .about-content p {
+
+        font-size: 14px;
+
+    }
+
+    .software-list {
+
+        gap: 22px;
+
+    }
+
+    .software-icon {
+
+        width: 55px;
+
+        height: 55px;
+
+        font-size: 25px;
+
+    }
+
+    .about-disciplines {
+
+        margin-top: 45px;
+
+    }
+
+}
+
+/* ==================================
+   ABOUT NO IMAGE RESPONSIVE
+================================== */
+
+@media (max-width: 991px) {
+
+    .about-section {
+        padding: 80px 0;
+    }
+
+    .about-content {
+        padding-right: 0;
+        margin-top: 0;
+    }
+
+    .about-software-panel {
+        width: 100%;
+    }
+
+    .about-disciplines {
+        margin-top: 45px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .about-heading {
+        margin: 30px 0 35px;
+    }
+
+    .about-heading h2 {
+        font-size: 42px;
+    }
+
+    .about-content h3 {
+        font-size: 28px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .about-software-panel {
+        padding: 18px;
+    }
+
+    .software-panel-heading h4 {
+        font-size: 20px;
+    }
+
+    .about-software-card {
+        gap: 12px;
+        padding: 20px 5px;
+    }
+
+    .about-software-card .software-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 23px;
+    }
+
+    .software-information h5 {
+        font-size: 15px;
+    }
+
+    .software-information p {
+        font-size: 11px;
+    }
+
+}
+
+/* ==================================
+   SELECTED WORKS RESPONSIVE
+================================== */
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .work-section {
+        padding: 85px 0;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 20px;
+    }
+
+    .work-heading h2 {
+        font-size: 75px;
+    }
+
+    .work-info h3 {
+        font-size: 18px;
+    }
+
+    .ncit-flipbook-stage {
+        height: clamp(360px, 58vw, 600px);
+    }
+
+    .visiting-cards-stage {
+        padding: 32px 22px 28px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 575px) {
+
+    .work-section {
+        padding: 65px 0;
+    }
+
+    .work-section-header span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .work-heading {
+        margin: 30px 0;
+    }
+
+    .work-heading h2 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .work-heading p {
+        font-size: 14px;
+    }
+
+    .work-filters {
+        gap: 8px;
+    }
+
+    .category-menu {
+        width: min(240px, calc(100vw - 40px));
+    }
+
+    .category-menu.align-right {
+        right: 0;
+        left: auto;
+    }
+
+    .filter-btn {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .work-info h3 {
+        font-size: 18px;
+    }
+
+    .work-dialog {
+        padding: 15px;
+        max-height: 94vh;
+    }
+
+    .viewer-header h3 {
+        font-size: 21px;
+    }
+
+    .viewer-nav {
+        padding: 10px 12px;
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .viewer-close {
+        width: 38px;
+        height: 38px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .ncit-flipbook {
+        padding: 12px 8px;
+    }
+
+    .ncit-flipbook-stage {
+        height: min(70vh, 590px);
+        min-height: 330px;
+    }
+
+    .ncit-flipbook-book {
+        max-width: 500px;
+    }
+
+    .ncit-flipbook-controls {
+        gap: 7px;
+    }
+
+    .ncit-flipbook-button {
+        min-height: 38px;
+        gap: 6px;
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .ncit-flipbook-label {
+        min-width: 100px;
+        font-size: 11px;
+    }
+
+    .visiting-cards-stage {
+        padding: 24px 16px 22px;
+    }
+
+    .vcard-scene {
+        padding-bottom: 22px;
+        perspective: 1200px;
+    }
+
+    .vcard-title {
+        font-size: 15px;
+    }
+
+    .vcard-hint {
+        font-size: 11px;
+    }
+
+}
+
+/* ==================================
+   CREATIVE TOOLKIT RESPONSIVE
+================================== */
+
+@media (max-width: 991px) {
+
+    .toolkit-section {
+        padding: 85px 0;
+    }
+
+    .toolkit-software-card {
+        padding: 22px;
+    }
+
+    .toolkit-software-card h3 {
+        font-size: 20px;
+    }
+
+    .featured-web-project {
+        padding: 35px;
+    }
+
+    .web-project-visual {
+        max-width: 500px;
+        margin: 20px auto 0;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .toolkit-section {
+        padding: 65px 0;
+    }
+
+    .toolkit-heading {
+        margin: 30px 0;
+    }
+
+    .toolkit-heading h2 {
+        font-size: 45px;
+        letter-spacing: -2px;
+    }
+
+    .toolkit-heading p {
+        font-size: 14px;
+    }
+
+    .toolkit-software-card {
+        padding: 25px;
+    }
+
+    .toolkit-subheading {
+        margin-top: 45px;
+    }
+
+    .toolkit-subheading h3 {
+        font-size: 28px;
+    }
+
+    .creative-skill-card {
+        padding: 25px;
+    }
+
+    .featured-web-project {
+        margin-top: 45px;
+        padding: 25px;
+    }
+
+    .featured-project-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .featured-web-project h3 {
+        font-size: 40px;
+    }
+
+    .featured-web-project p {
+        font-size: 14px;
+    }
+
+    .browser-content {
+        min-height: 200px;
+    }
+
+    .browser-content h4 {
+        font-size: 35px;
+    }
+
+    .browser-address {
+        font-size: 8px;
+    }
+
+    .live-website-btn {
+        width: 100%;
+    }
+
+}
